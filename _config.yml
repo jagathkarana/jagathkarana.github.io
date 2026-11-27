@@ -1,0 +1,7 @@
+# Keep repo files that are not part of the site off the published Pages site.
+exclude:
+  - AGENTS.md
+  - CLAUDE.md
+  - README.md
+  - docs/
+  - .claude/
